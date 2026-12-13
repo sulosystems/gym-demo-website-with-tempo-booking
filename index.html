@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayview Fitness — Your neighbourhood gym, training &amp; classes</title>
+<meta name="description" content="Your neighbourhood gym on Harbour Road. No-contract memberships, personal training and friendly group classes. Book a free tour or a class online in 30 seconds.">
+<meta name="theme-color" content="#f4f7fb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/01-storefront.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bar">Day passes welcome · Open today until <span id="close-time">9 pm</span> · <a href="tel:+15550145500">(555) 014 5500</a></div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Bayview Fitness, home"><span class="logo__mark">B</span><span class="logo__text">Bayview Fitness<small>Gym · Training · Classes</small></span></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#services">Classes &amp; training</a>
+    <a href="#plans">Memberships</a>
+    <a href="#team">Coaches</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <button class="btn btn--small" type="button" data-tempo-open>Book online</button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="chips"><span class="chip chip--star">★ 4.8 <em>· 214 reviews</em></span><span class="chip">No contracts</span></p>
+      <h1>A gym that's<br><span>easy to join.</span></h1>
+      <p class="hero__sub">Real equipment, friendly coaches and classes for every level, a few minutes from your door. Try us free for a week, no pressure and no pushy sales pitch.</p>
+      <div class="hero__actions">
+        <button class="btn" type="button" data-tempo-open data-tempo-service="tour">Book a free tour</button>
+        <a class="btn btn--ghost" href="tel:+15550145500">Call (555) 014 5500</a>
+      </div>
+      <p class="hero__next" id="next-free" hidden></p>
+    </div>
+    <div class="hero__photo">
+      <img src="images/01-storefront.webp" alt="The Bayview Fitness storefront on Harbour Road with its navy awning" width="1920" height="1080" fetchpriority="high">
+      <div class="sticker">Open since 2014</div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Why people join">
+    <div><b>Free</b><span>first week, no card needed</span></div>
+    <div><b>No</b><span>contracts, cancel any time</span></div>
+    <div><b>5:30 am</b><span>to 9 pm on weekdays</span></div>
+    <div><b>Text</b><span>alerts when a class spot opens</span></div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section__head">
+      <p class="kicker">Book a session</p>
+      <h2>Pick it, book it, show up.</h2>
+      <p class="lede">Tap anything to see times. Classes show how many spots are left, and full ones let you join the waitlist.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Categories" id="tabs"></div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="section" id="plans">
+    <div class="section__head">
+      <p class="kicker">Memberships</p>
+      <h2>Simple prices, posted upfront.</h2>
+      <p class="lede">Month to month. Pause or cancel online any time.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Gym</h3>
+        <p class="plan__price"><b>$29</b><span>/ month</span></p>
+        <ul><li>Open gym 5:30 am – 9 pm</li><li>Cardio, weights and stretch area</li><li>Free locker and towels</li></ul>
+        <button class="btn btn--ghost btn--block" type="button" data-tempo-open data-tempo-service="tour">Try it free</button>
+      </article>
+      <article class="plan plan--pop">
+        <p class="plan__tag">Most popular</p>
+        <h3>Gym + Classes</h3>
+        <p class="plan__price"><b>$49</b><span>/ month</span></p>
+        <ul><li>Everything in Gym</li><li>Unlimited group classes</li><li>Bring a friend free, once a month</li></ul>
+        <button class="btn btn--block" type="button" data-tempo-open data-tempo-service="tour">Try it free</button>
+      </article>
+      <article class="plan">
+        <h3>Coached</h3>
+        <p class="plan__price"><b>$149</b><span>/ month</span></p>
+        <ul><li>Everything in Gym + Classes</li><li>Four 1:1 sessions a month</li><li>Written plan and check-ins</li></ul>
+        <button class="btn btn--ghost btn--block" type="button" data-tempo-open data-tempo-service="assess">Book a check-in</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--gallery" id="inside">
+    <div class="section__head">
+      <p class="kicker">Come on in</p>
+      <h2>Clean, bright and not intimidating.</h2>
+    </div>
+    <div class="bento">
+      <figure class="b1"><img src="images/02-interior.webp" alt="The gym floor with treadmills by the front window and a free-weights area" loading="lazy"></figure>
+      <figure class="b2"><img src="images/03-training.webp" alt="A coach guiding a client through goblet squats" loading="lazy"></figure>
+      <figure class="b3"><img src="images/04-class.webp" alt="A group class doing circuits together" loading="lazy"></figure>
+      <figure class="b4"><img src="images/05-boxing.webp" alt="Heavy bag work in the boxing corner" loading="lazy"></figure>
+      <figure class="b5"><img src="images/06-strong55.webp" alt="The Strength 55 plus class with light dumbbells and bands" loading="lazy"></figure>
+      <figure class="b6"><img src="images/08-desk.webp" alt="The front desk, with towels and a friendly hello" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section split" id="team">
+    <figure class="split__photo"><img src="images/07-team.webp" alt="The Bayview Fitness coaches laughing together" loading="lazy"></figure>
+    <div class="split__copy">
+      <p class="kicker">The coaches</p>
+      <h2>Neighbours first, trainers second.</h2>
+      <p class="lede">Most members live within fifteen minutes of the gym. We learn your name by the second visit, and we will tell you honestly what works. Never been in a gym? You are exactly who we built this for.</p>
+      <ul class="people">
+        <li><b>Sam</b><span>Owner · head trainer</span></li>
+        <li><b>Keisha</b><span>Boxing &amp; bootcamp</span></li>
+        <li><b>Tomás</b><span>Strength &amp; lifting</span></li>
+        <li><b>Joan</b><span>Strength 55+ &amp; mobility</span></li>
+      </ul>
+      <button class="btn" type="button" data-tempo-open data-tempo-service="intro">Book a free intro workout</button>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="section__head">
+      <p class="kicker">Member words</p>
+      <h2>Regulars say it best.</h2>
+    </div>
+    <div class="reviews">
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“I was nervous about joining a gym at 52. Sam walked me round, no pressure, and now I'm here three mornings a week.”</blockquote><figcaption>Linda R.</figcaption></figure>
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“The class was full, so I joined the waitlist and got a text twenty minutes later with a spot. Brilliant.”</blockquote><figcaption>Marcus T.</figcaption></figure>
+      <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“Prices are on the website, you can cancel online, and the coaches actually remember your name. That's all I wanted.”</blockquote><figcaption>Aaliyah K.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="visit__card">
+      <div>
+        <p class="kicker">Visit us</p>
+        <h2>212 Harbour Road</h2>
+        <p class="lede">Next to the pharmacy, with free parking behind the building and a bus stop at the corner.</p>
+        <dl class="hours" id="hours"></dl>
+        <p class="contact"><a href="tel:+15550145500">(555) 014 5500</a> · <a href="mailto:hello@bayviewfitness.example">hello@bayviewfitness.example</a></p>
+      </div>
+      <div class="visit__book">
+        <p class="visit__title">Book in 30 seconds</p>
+        <p>Choose a tour, a coach or a class, pick a time, done. No account, no app, no phone tag.</p>
+        <button class="btn btn--block" type="button" data-tempo-open>Choose a time</button>
+        <p class="by">Online booking by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Bayview Fitness</span>
+  <span class="foot__demo">Demo site by <a href="https://sulosystems.com" target="_blank" rel="noopener">Sulo Systems</a> · bookings by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></span>
+</footer>
+
+<div class="mobile-book"><button class="btn btn--block" type="button" data-tempo-open>Book online</button></div>
+<div class="toasts" aria-live="polite"></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
